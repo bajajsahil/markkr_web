@@ -255,12 +255,12 @@ header{
     display: flex;
     justify-content: center;
     align-items: center;
-}
+}/*
 .banner-sec .banner-details .banner-inner-content{
-    /*margin-left: 30px;*/
+    margin-left: 30px;
     margin-right: 30px;
-    /*width:85% ;*/
-}
+    /*width:85% ;
+}*/
 .banner-sec .banner-details .banner-inner-content .banner-heading{
     font-size: 45px;
     margin-bottom: 25px;
